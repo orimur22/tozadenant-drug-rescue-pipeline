@@ -1,6 +1,6 @@
 # Drug Rescue & Lead Remodeling Lab (Neurodegeneration)
 
-> **[Launch Live Interactive Compound Explorer](https://orimur22.github.io/tozadenant-drug-rescue-pipeline/04_validation_and_showcase/tozadenant_rescue_explorer.html)** — Inspect, filter, and compare all PAINS-clean Tozadenant rescue candidates directly in your browser.
+> **[Launch Live Interactive Compound Explorer](https://orimur22.github.io/tozadenant-drug-rescue-pipeline/04_validation_and_showcase/tozadenant_rescue_explorer.html)** | **[Launch Live 3D A2AR Pocket Viewer](https://orimur22.github.io/tozadenant-drug-rescue-pipeline/04_validation_and_showcase/tozadenant_3d_viewer.html)** — Inspect, filter, and explore all PAINS-clean Tozadenant rescue candidates in 2D and 3D directly in your browser.
 
 An open, reproducible computational drug-discovery pipeline focused on **rescuing stalled or failed late-stage clinical candidates** ("drug rescue" and "surgical lead remodeling").
 
