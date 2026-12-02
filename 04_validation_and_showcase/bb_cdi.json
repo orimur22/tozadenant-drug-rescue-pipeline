@@ -1,0 +1,21 @@
+{
+  "identifiers": {
+    "IdentifierList": {
+      "CID": [
+        68263
+      ]
+    }
+  },
+  "properties": {
+    "PropertyTable": {
+      "Properties": [
+        {
+          "CID": 68263,
+          "SMILES": "C1=CN(C=N1)C(=O)N2C=CN=C2",
+          "ConnectivitySMILES": "C1=CN(C=N1)C(=O)N2C=CN=C2",
+          "InChIKey": "PFKFTWBEEFSNDU-UHFFFAOYSA-N"
+        }
+      ]
+    }
+  }
+}

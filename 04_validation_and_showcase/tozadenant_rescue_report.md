@@ -25,7 +25,23 @@ Evaluated via `pareto_frontier_optimizer.py` (Maximize `CNS_MPO`, Maximize `QED`
 
 ![Top Rescued Leads vs Parent Tozadenant](top_leads_comparison.png)
 
-## 3. CellGemma Transcriptomic Validation (`google/cellgemma-e4b`)
+## 3. 3D $A_{2A}$R Orthosteric Pocket Alignment (`PDB: 5NM4`, `CrippenO3A` + `MMFF94s`)
+
+All top leads were embedded as 25-conformer `ETKDGv3` ensembles, `MMFF94s`-minimized, and aligned to the crystal antagonist `ZM241385` (`ZMA`) inside `5NM4` ([run_3d_pocket_check.py](run_3d_pocket_check.py), [3d_pocket_interactions.csv](3d_pocket_interactions.csv)):
+
+| Candidate ID | `ZMA` 3D Shape Sim | Min Protein Dist (Å) | `ASN358` / N253 H-Bond (Å) | `GLU178` / E169 H-Bond (Å) | `PHE177` / F168 $\pi$-Stack (Å) | Clash-Free |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| `Parent_Tozadenant` | `0.490` | `2.30` | `3.11` | `3.38` | `3.81` | **Yes** |
+| **`TZ-03_Fluoro_Block`** | `0.437` | `2.12` | **`3.10`** | **`2.34`** | `4.40` | **Yes** |
+| **`TZ-01_Pyridyl_Aza`** | **`0.517`** | `2.44` | **`3.23`** | `3.54` | **`3.81`** | **Yes** |
+| **`TZ-10_THP_Pyridyl`** | `0.500` | `2.44` | **`3.11`** | `3.61` | **`3.76`** | **Yes** |
+| `TZ-06_THP_C_linked` | `0.431` | `2.35` | `3.33` | `4.64` | `4.11` | **Yes** |
+
+## 4. Synthesis Route & Commercial Building Blocks (`TZ-03_Fluoro_Block`)
+
+See [tz03_synthesis_plan.md](tz03_synthesis_plan.md) for the full 2- to 3-step route using verified PubChem building blocks (`CID 26597106`, `CID 8083`, `CID 15649174`, `CID 68263`) and the attested ORD urea-coupling precedent (`US07368446B2`, **78.0% median yield**).
+
+## 5. CellGemma Transcriptomic Validation (`google/cellgemma-e4b`)
 
 Comparing `Parent_Tozadenant` vs Pareto-optimal **`TZ-03_Fluoro_Block`** (`tahoe` A549, `cell_idx=0`, `1.0 µM`):
 - **Global Perturbation Concordance:** `314` up / `146` down DEGs for `TZ-03` (vs `318` up / `139` down for Parent), with **Pearson $r = 0.639$** ($n = 113$ shared DEGs; `58` shared up, `16` shared down).
@@ -37,7 +53,7 @@ Comparing `Parent_Tozadenant` vs Pareto-optimal **`TZ-03_Fluoro_Block`** (`tahoe
   - `MT-CO3`: `-0.4889` $\rightarrow$ `-0.3863`
   - `MT-ATP6`: `-0.4341` $\rightarrow$ `-0.3394`
 
-## 4. Recommended Translational Wet-Lab Validation Plan
+## 6. Recommended Translational Wet-Lab Validation Plan
 
 1. **Primary Pharmacology & Subtype Selectivity:** Radioligand binding ($K_i$) and cAMP functional antagonism ($IC_{50}$) on human $A_{2A}$R (`ADORA2A`) vs $A_1$R, $A_{2B}$R, and $A_3$R for **`TZ-03_Fluoro_Block`**, **`TZ-06_THP_C_linked`**, and **`TZ-10_THP_Pyridyl`**.
 2. **Reactive Metabolite & Neutrophil Toxicity Gate (Direct Failure-Mode Assay):**

@@ -26,6 +26,10 @@ Rather than *de novo* target discovery, this project starts from **clinically va
 
 ![Top Rescued Leads vs Parent Tozadenant](04_validation_and_showcase/top_leads_comparison.png)
 
+### 3D Pocket Fit (`PDB: 5NM4`) & Synthesis Feasibility
+- **3D Orthosteric Alignment (`CrippenO3A` + `MMFF94s`):** `TZ-03_Fluoro_Block`, `TZ-01_Pyridyl_Aza`, and `TZ-10_THP_Pyridyl` all fit steric-clash-free inside `5NM4` (`Min_Dist >= 2.12 Å`) while preserving `Asn253` (`3.10–3.23 Å`) and `Glu169` (`2.34–3.61 Å`) polar contacts ([3d_pocket_interactions.csv](04_validation_and_showcase/3d_pocket_interactions.csv)).
+- **2–3 Step Synthesis & Precedent:** Verified commercial PubChem building blocks (`CID 26597106`, `CID 8083`, `CID 15649174`, `CID 68263`) + attested ORD urea coupling (`US07368446B2`, **78.0% median yield**) ([tz03_synthesis_plan.md](04_validation_and_showcase/tz03_synthesis_plan.md)).
+
 ### Transcriptomic Validation (`CellGemma`, `google/cellgemma-e4b`)
 - Comparing **`TZ-03_Fluoro_Block`** vs **Parent Tozadenant** (`tahoe` A549, `1.0 µM`):
   - **Core Response Preserved:** Pearson $r = 0.639$ across $n = 113$ shared DEGs (`314` up / `146` down vs `318` up / `139` down).

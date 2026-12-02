@@ -1,0 +1,21 @@
+{
+  "identifiers": {
+    "IdentifierList": {
+      "CID": [
+        15649174
+      ]
+    }
+  },
+  "properties": {
+    "PropertyTable": {
+      "Properties": [
+        {
+          "CID": 15649174,
+          "SMILES": "CC1(CCNCC1)O",
+          "ConnectivitySMILES": "CC1(CCNCC1)O",
+          "InChIKey": "CXBLQEIODBBSQD-UHFFFAOYSA-N"
+        }
+      ]
+    }
+  }
+}

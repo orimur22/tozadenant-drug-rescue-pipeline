@@ -1,0 +1,5 @@
+ID,SMILES,Role,canonical_smiles,inchikey,target_procure_mg,pricing_status,optimal_vendor,optimal_catalog_id,optimal_pack_mg,optimal_price_usd,optimal_price_per_mg,optimal_in_stock,optimal_lead_time_days
+Nc1nc2c(F)ccc(Br)c2s1,Core aryl-bromide (7-bromo-4-fluoro-1,3-benzothiazol-2-amine),Core aryl-bromide (7-bromo-4-fluoro-1,,100.0,unverified_missing_api_key_or_catalog,,,,,,False,
+C1COCCN1,Buchwald-Hartwig coupling partner (morpholine),,Buchwald-Hartwig coupling partner (morpholine),,100.0,unverified_missing_api_key_or_catalog,,,,,,False,
+CC1(O)CCNCC1,Urea tail building block (4-methylpiperidin-4-ol),,Urea tail building block (4-methylpiperidin-4-ol),,100.0,unverified_missing_api_key_or_catalog,,,,,,False,
+O=C(n1ccnc1)n1ccnc1,Urea coupling reagent (1,1'-carbonyldiimidazole),Urea coupling reagent (1,,100.0,unverified_missing_api_key_or_catalog,,,,,,False,

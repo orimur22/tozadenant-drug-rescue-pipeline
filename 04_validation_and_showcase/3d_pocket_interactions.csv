@@ -1,0 +1,6 @@
+ID,ZMA_3D_Shape_Sim,Min_Protein_Dist_A,HBond_Dist_ASN358_N253_A,HBond_Dist_GLU178_E169_A,PiStack_Dist_PHE177_F168_A,Steric_Clash_Free
+Parent_Tozadenant,0.49,2.3,3.11,3.38,3.81,True
+TZ-03_Fluoro_Block,0.437,2.12,3.1,2.34,4.4,True
+TZ-01_Pyridyl_Aza,0.517,2.44,3.23,3.54,3.81,True
+TZ-06_THP_C_linked,0.431,2.35,3.33,4.64,4.11,True
+TZ-10_THP_Pyridyl,0.5,2.44,3.11,3.61,3.76,True

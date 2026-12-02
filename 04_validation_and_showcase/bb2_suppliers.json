@@ -1,0 +1,4 @@
+{
+  "query": "C1COCCN1",
+  "error": "Failed to resolve compound: HTTP Error 404 while fetching https://pubchem.ncbi.nlm.nih.gov/rest/compound/inchikey/YNAVUWVOSKDBBP-UHFFFAOYSA-N/property/CanonicalSMILES,IsomericSMILES,IUPACName,MolecularWeight,InChIKey/JSON\nServer body: <!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"robots\" content=\"noindex,nofollow,noarchive\">\n    <title>404: Not Found</title>\n    <script type=\"text/javascript\">\n      window.ncbi_startTime = new Date ()\n      \n    </script>\n    <script type=\"application/ld+json\">\n      {\n          \"@context\": \"https://schema.org\",\n          \"@type\": \"Organization\",\n          \"name\": \"PubChem\",\n          \"url\": \"https://pubchem.ncbi.nlm.nih.gov\",\n          \"logo\": \"https://..."
+}
