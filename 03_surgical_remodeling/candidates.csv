@@ -1,0 +1,12 @@
+ID,SMILES,Design_Rationale
+Parent_Tozadenant,COc1ccc(N2CCOCC2)c2sc(NC(=O)N3CCC(C)(O)CC3)nc12,Parent Phase 3 asset (PAINS anil_di_alk_C(246))
+TZ-01_Pyridyl_Aza,COc1cnc(N2CCOCC2)c2sc(NC(=O)N3CCC(C)(O)CC3)nc12,Aza-benzothiazole core (breaks p-alkoxyaniline HOMO)
+TZ-02_OCF3_Block,FC(F)(F)Oc1ccc(N2CCOCC2)c2sc(NC(=O)N3CCC(C)(O)CC3)nc12,OCF3 metabolic block of O-demethylation
+TZ-03_Fluoro_Block,Fc1ccc(N2CCOCC2)c2sc(NC(=O)N3CCC(C)(O)CC3)nc12,Fluoro electronic deactivation of aniline ring
+TZ-04_Cyano_EWG,N#Cc1ccc(N2CCOCC2)c2sc(NC(=O)N3CCC(C)(O)CC3)nc12,Cyano strong EWG replacement for OMe
+TZ-05_Sulfone_EWG,CS(=O)(=O)c1ccc(N2CCOCC2)c2sc(NC(=O)N3CCC(C)(O)CC3)nc12,Methylsulfonyl EWG replacement for OMe
+TZ-06_THP_C_linked,COc1ccc(C2CCOCC2)c2sc(NC(=O)N3CCC(C)(O)CC3)nc12,C-linked tetrahydropyran (removes aniline N)
+TZ-07_Morpholinone,COc1ccc(N2CCOC(=O)C2)c2sc(NC(=O)N3CCC(C)(O)CC3)nc12,Morpholin-3-one lactam (non-oxidizable anilide)
+TZ-08_N_Me_Pyrazole,COc1ccc(-c2cnn(C)c2)c2sc(NC(=O)N3CCC(C)(O)CC3)nc12,C-linked 1-methylpyrazol-4-yl (removes aniline N)
+TZ-09_THP_Fluoro,Fc1ccc(C2CCOCC2)c2sc(NC(=O)N3CCC(C)(O)CC3)nc12,C-linked THP + fluoro dual-deactivation
+TZ-10_THP_Pyridyl,COc1cnc(C2CCOCC2)c2sc(NC(=O)N3CCC(C)(O)CC3)nc12,C-linked THP + aza-benzothiazole dual-rescue

@@ -1,0 +1,21 @@
+{
+  "molecular_weight": 406.508,
+  "logp": 2.52,
+  "tpsa": 87.2,
+  "hbd": 2,
+  "hba": 7,
+  "rotatable_bonds": 3,
+  "fraction_csp3": 0.579,
+  "bertz_complexity": 853.0,
+  "heavy_atom_count": 28,
+  "ring_count": 4,
+  "aromatic_ring_count": 2,
+  "qed": 0.8146,
+  "lipinski_violations": 0,
+  "lipinski_pass": true,
+  "veber_pass": true,
+  "structural_alerts_count": 1,
+  "alerts": [
+    "anil_di_alk_C(246)"
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "atc_classifications": [],
+  "availability_type": null,
+  "biotherapeutic": null,
+  "black_box_warning": 0,
+  "chemical_probe": 0,
+  "chirality": 2,
+  "cross_references": [],
+  "dosed_ingredient": false,
+  "first_approval": null,
+  "first_in_class": 0,
+  "helm_notation": null,
+  "inorganic_flag": 0,
+  "max_phase": "3.0",
+  "molecule_chembl_id": "CHEMBL2105747",
+  "molecule_hierarchy": {
+    "active_chembl_id": "CHEMBL2105747",
+    "molecule_chembl_id": "CHEMBL2105747",
+    "parent_chembl_id": "CHEMBL2105747"
+  },
+  "molecule_properties": {
+    "alogp": "2.52",
+    "aromatic_rings": 2,
+    "full_molformula": "C19H26N4O4S",
+    "full_mwt": "406.51",
+    "hba": 7,
+    "hbd": 2,
+    "heavy_atoms": 28,
+    "mw_freebase": "406.51",
+    "np_likeness_score": "-1.42",
+    "num_ro5_violations": 0,
+    "psa": "87.16",
+    "qed_weighted": "0.81",
+    "ro3_pass": "N",
+    "rtb": 3
+  },
+  "molecule_structures": {
+    "canonical_smiles": "COc1ccc(N2CCOCC2)c2sc(NC(=O)N3CCC(C)(O)CC3)nc12",
+    "molfile": "\n     RDKit          2D\n\n 28 31  0  0  0  0  0  0  0  0999 V2000\n   -5.6866    1.8857    0.0000 O   0  0  0  0  0  0  0  0  0  0  0  0\n   -6.4011    1.4732    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -6.4011    0.6482    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -5.6866    0.2357    0.0000 N   0  0  0  0  0  0  0  0  0  0  0  0\n   -4.9721    0.6482    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -4.9721    1.4732    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -5.6866   -0.5893    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -6.4011   -1.0018    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -6.4011   -1.8268    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -5.6866   -2.2393    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -4.9721   -1.0018    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -4.2019   -0.7061    0.0000 S   0  0  0  0  0  0  0  0  0  0  0  0\n   -4.9721   -1.8268    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -4.1321   -2.0392    0.0000 N   0  0  0  0  0  0  0  0  0  0  0  0\n   -3.6828   -1.3473    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -2.8578   -1.3473    0.0000 N   0  0  0  0  0  0  0  0  0  0  0  0\n   -2.4453   -0.6328    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -2.8578    0.0816    0.0000 O   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.6203   -0.6328    0.0000 N   0  0  0  0  0  0  0  0  0  0  0  0\n    0.0298   -0.6328    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.3827    0.0816    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.2078    0.0816    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.2078   -1.3473    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.3827   -1.3473    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    0.7442   -0.2203    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    0.7442   -1.0453    0.0000 O   0  0  0  0  0  0  0  0  0  0  0  0\n   -5.6866   -3.0643    0.0000 O   0  0  0  0  0  0  0  0  0  0  0  0\n   -5.1032   -3.6477    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n  1  2  1  0\n  1  6  1  0\n  2  3  1  0\n  3  4  1  0\n  4  5  1  0\n  5  6  1  0\n  4  7  1  0\n  7  8  2  0\n  7 11  1  0\n  8  9  1  0\n  9 10  2  0\n 10 13  1  0\n 12 11  1  0\n 12 15  1  0\n 13 14  1  0\n 14 15  2  0\n 13 11  2  0\n 15 16  1  0\n 16 17  1  0\n 17 18  2  0\n 17 19  1  0\n 22 19  1  0\n 19 23  1  0\n 20 21  1  0\n 20 24  1  0\n 21 22  1  0\n 23 24  1  0\n 20 25  1  0\n 20 26  1  0\n 10 27  1  0\n 27 28  1  0\nM  END\n> <chembl_id>\nCHEMBL2105747\n\n> <chembl_pref_name>\nTOZADENANT",
+    "standard_inchi": "InChI=1S/C19H26N4O4S/c1-19(25)5-7-23(8-6-19)18(24)21-17-20-15-14(26-2)4-3-13(16(15)28-17)22-9-11-27-12-10-22/h3-4,25H,5-12H2,1-2H3,(H,20,21,24)",
+    "standard_inchi_key": "XNBRWUQWSKXMPW-UHFFFAOYSA-N"
+  },
+  "molecule_synonyms": [
+    {
+      "molecule_synonym": "A-2A (3)",
+      "syn_type": "RESEARCH_CODE",
+      "synonyms": "A-2A (3)"
+    },
+    {
+      "molecule_synonym": "A2A (3)",
+      "syn_type": "RESEARCH_CODE",
+      "synonyms": "A2A (3)"
+    },
+    {
+      "molecule_synonym": "A2A-(3)",
+      "syn_type": "RESEARCH_CODE",
+      "synonyms": "A2A-(3)"
+    },
+    {
+      "molecule_synonym": "RO-4494351",
+      "syn_type": "RESEARCH_CODE",
+      "synonyms": "RO-4494351"
+    },
+    {
+      "molecule_synonym": "RO4494351",
+      "syn_type": "RESEARCH_CODE",
+      "synonyms": "RO4494351"
+    },
+    {
+      "molecule_synonym": "RO-4494351-000",
+      "syn_type": "RESEARCH_CODE",
+      "synonyms": "RO-4494351-000"
+    },
+    {
+      "molecule_synonym": "RO-4494351000",
+      "syn_type": "RESEARCH_CODE",
+      "synonyms": "RO-4494351000"
+    },
+    {
+      "molecule_synonym": "RO4494351-000",
+      "syn_type": "RESEARCH_CODE",
+      "synonyms": "RO4494351-000"
+    },
+    {
+      "molecule_synonym": "RO-4494351-002",
+      "syn_type": "RESEARCH_CODE",
+      "synonyms": "RO-4494351-002"
+    },
+    {
+      "molecule_synonym": "RO4494351-002",
+      "syn_type": "RESEARCH_CODE",
+      "synonyms": "RO4494351-002"
+    },
+    {
+      "molecule_synonym": "SYN-115",
+      "syn_type": "RESEARCH_CODE",
+      "synonyms": "SYN-115"
+    },
+    {
+      "molecule_synonym": "SYN115",
+      "syn_type": "RESEARCH_CODE",
+      "synonyms": "SYN115"
+    },
+    {
+      "molecule_synonym": "Tozadenant",
+      "syn_type": "USAN",
+      "synonyms": "Tozadenant"
+    },
+    {
+      "molecule_synonym": "Tozadenant",
+      "syn_type": "INN",
+      "synonyms": "TOZADENANT"
+    },
+    {
+      "molecule_synonym": "Tozadenant",
+      "syn_type": "OTHER",
+      "synonyms": "TOZADENANT"
+    }
+  ],
+  "molecule_type": "Small molecule",
+  "natural_product": 1,
+  "oral": false,
+  "orphan": 0,
+  "parenteral": false,
+  "polymer_flag": 0,
+  "pref_name": "TOZADENANT",
+  "prodrug": 0,
+  "structure_type": "MOL",
+  "therapeutic_flag": false,
+  "topical": false,
+  "usan_stem": "-adenant",
+  "usan_stem_definition": "adenosine receptor antagonists",
+  "usan_substem": "-adenant",
+  "usan_year": 2011,
+  "veterinary": 0,
+  "withdrawn_flag": false,
+  "_license_notice": "Data from the ChEMBL Database. Please review the licensing terms at https://www.ebi.ac.uk/chembl/"
+}

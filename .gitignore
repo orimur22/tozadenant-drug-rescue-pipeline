@@ -1,0 +1,17 @@
+# Python & virtual environments
+.venv/
+**/.venv/
+__pycache__/
+*.py[cod]
+
+# Local tool caches & license markers
+.licenses/
+.agents/
+
+# Compressed structure archives
+*.pdb.gz
+*.cif.gz
+
+# OS / Editor
+.DS_Store
+Thumbs.db

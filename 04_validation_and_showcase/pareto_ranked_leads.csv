@@ -1,0 +1,9 @@
+ID,SMILES,Design_Rationale,MW,cLogP,TPSA,HBD,HBA,RotB,Fsp3,HeavyAtoms,Rings,AromaticRings,AliphaticRings,MaxRingSize,is_macrocycle,QED,SA_Score,CNS_MPO,PAINS_Status,Ro5_Violations,Pareto_Rank,Is_Pareto_Front
+TZ-01_Pyridyl_Aza,COc1cnc(N2CCOCC2)c2sc(NC(=O)N3CCC(C)(O)CC3)nc12,Aza-benzothiazole core (breaks p-alkoxyaniline HOMO),407.496,1.92,100.1,2,8,3,0.611,28,4,2,2,6,False,0.8017,2.83,4.83,Clean,0,2,False
+TZ-03_Fluoro_Block,Fc1ccc(N2CCOCC2)c2sc(NC(=O)N3CCC(C)(O)CC3)nc12,Fluoro electronic deactivation of aniline ring,394.472,2.65,77.9,2,6,2,0.556,27,4,2,2,6,False,0.8189,2.74,4.93,Clean,0,1,True
+TZ-04_Cyano_EWG,N#Cc1ccc(N2CCOCC2)c2sc(NC(=O)N3CCC(C)(O)CC3)nc12,Cyano strong EWG replacement for OMe,401.492,2.38,101.7,2,7,2,0.526,28,4,2,2,6,False,0.8012,2.87,4.62,Clean,0,3,False
+TZ-05_Sulfone_EWG,CS(=O)(=O)c1ccc(N2CCOCC2)c2sc(NC(=O)N3CCC(C)(O)CC3)nc12,Methylsulfonyl EWG replacement for OMe,454.574,1.92,112.1,2,8,3,0.579,30,4,2,2,6,False,0.7286,2.85,4.09,Clean,0,3,False
+TZ-06_THP_C_linked,COc1ccc(C2CCOCC2)c2sc(NC(=O)N3CCC(C)(O)CC3)nc12,C-linked tetrahydropyran (removes aniline N),405.52,3.58,83.9,2,6,3,0.6,28,4,2,2,6,False,0.8155,2.79,4.1,Clean,0,2,False
+TZ-08_N_Me_Pyrazole,COc1ccc(-c2cnn(C)c2)c2sc(NC(=O)N3CCC(C)(O)CC3)nc12,C-linked 1-methylpyrazol-4-yl (removes aniline N),401.492,3.08,92.5,2,6,3,0.421,28,4,3,1,6,False,0.7036,2.77,4.54,Clean,0,2,False
+TZ-09_THP_Fluoro,Fc1ccc(C2CCOCC2)c2sc(NC(=O)N3CCC(C)(O)CC3)nc12,C-linked THP + fluoro dual-deactivation,393.484,3.71,74.7,2,5,2,0.579,27,4,2,2,6,False,0.8157,2.87,4.05,Clean,0,2,False
+TZ-10_THP_Pyridyl,COc1cnc(C2CCOCC2)c2sc(NC(=O)N3CCC(C)(O)CC3)nc12,C-linked THP + aza-benzothiazole dual-rescue,406.508,2.97,96.8,2,7,3,0.632,28,4,2,2,6,False,0.8134,3.04,4.45,Clean,0,2,False

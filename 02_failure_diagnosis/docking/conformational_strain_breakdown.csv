@@ -1,0 +1,2 @@
+compound_id,smiles,net_charge,docking_score_kcal_mol,strain_energy_kcal_mol,e_bound_relaxed_kcal_mol,e_free_min_kcal_mol,e_bound_raw_kcal_mol,num_confs_sampled,rotatable_bonds,status
+query_ligand,COc1ccc(N2CCOCC2)c2sc(NC(=O)N3CCC(C)(O)CC3)nc12,,,,,,,0,,FAILED
