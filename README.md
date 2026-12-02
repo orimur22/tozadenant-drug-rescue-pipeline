@@ -1,5 +1,7 @@
 # Drug Rescue & Lead Remodeling Lab (Neurodegeneration)
 
+> **[Launch Live Interactive Compound Explorer](https://orimur22.github.io/tozadenant-drug-rescue-pipeline/04_validation_and_showcase/tozadenant_rescue_explorer.html)** — Inspect, filter, and compare all PAINS-clean Tozadenant rescue candidates directly in your browser.
+
 An open, reproducible computational drug-discovery pipeline focused on **rescuing stalled or failed late-stage clinical candidates** ("drug rescue" and "surgical lead remodeling").
 
 Rather than *de novo* target discovery, this project starts from **clinically validated targets** where potent small molecules failed in Phase II/III due to **fixable liabilities**—such as reactive-metabolite structural alerts or poor CNS exposure—and applies constrained medicinal chemistry, 3D target binding analysis, and transcriptomic perturbation profiling (**CellGemma**) to propose safer, synthesizable analogs.
@@ -42,4 +44,15 @@ Rather than *de novo* target discovery, this project starts from **clinically va
 
 ## Next Steps for Collaboration / Experimental Validation
 
-This project is an open-source computational discovery portfolio built on a single workstation using open scientific databases (`ChEMBL`, `ClinicalTrials.gov`, `RCSB PDB`) and open-source models/toolkits (`RDKit`, `OpenMM`, `Open Babel`, `CellGemma`). We welcome collaborations with medicinal chemistry or neurodegeneration groups interested in synthesizing and testing `TZ-03_Fluoro_Block` and `TZ-06_THP_C_linked` in $A_{2A}$R binding and HLM/MPO reactive-metabolite trapping assays.
+This project is an open-source computational discovery portfolio built on a single workstation using open scientific databases (`ChEMBL`, `ClinicalTrials.gov`, `RCSB PDB`, `Open Reaction Database`) and open-source models/toolkits (`RDKit`, `OpenMM`, `Open Babel`, `CellGemma`). All results are *in silico* predictions awaiting experimental $A_{2A}$R binding and HLM/MPO reactive-metabolite trapping validation.
+
+We welcome collaborations with medicinal chemistry, neurodegeneration, or computational drug discovery groups interested in synthesizing and testing `TZ-03_Fluoro_Block` and `TZ-06_THP_C_linked`.
+
+---
+
+## Author & Contact
+
+- **Oriol Mursola** — Independent Computational Drug Discovery & AI Researcher
+- **GitHub:** [@orimur22](https://github.com/orimur22)
+- **LinkedIn:** [linkedin.com/in/oriolmursola](https://www.linkedin.com/in/oriolmursola/)
+- **Email:** `orimursola@gmail.com`
