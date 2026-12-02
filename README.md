@@ -46,6 +46,18 @@ Rather than *de novo* target discovery, this project starts from **clinically va
 
 ---
 
+## Conclusion
+
+Our 4-layer computational pipeline concludes that **Tozadenant (`CHEMBL2105747`) is a viable candidate for surgical bioisosteric rescue**, prioritizing **`TZ-03_Fluoro_Block`** (`Fc1ccc(N2CCOCC2)c2sc(NC(=O)N3CCC(C)(O)CC3)nc12`) as the **Pareto-optimal lead** (with **`TZ-01_Pyridyl_Aza`** and **`TZ-10_THP_Pyridyl`** as structurally distinct backups):
+
+1. **Liability Removed:** Replaces the PAINS-flagged *p*-methoxy-aniline (`anil_di_alk_C(246)`) with a `-F` block, clearing all PAINS/Brenk/NIH alerts (`0` Ro5 violations) while improving `CNS MPO` (`4.91` $\rightarrow$ `4.93`) and `QED` (`0.8146` $\rightarrow$ `0.8189`).
+2. **3D Pocket Fit Preserved:** Aligns steric-clash-free inside `PDB: 5NM4` (`Min_Dist >= 2.12 Å`) while retaining polar contacts with `Asn253` (`3.10 Å`) and `Glu169` (`2.34 Å`).
+3. **Transcriptomic & Synthetic Feasibility:** Retains the shared CellGemma transcriptional signature (`r = 0.639`, `n = 113` DEGs) while attenuating mitochondrial OXPHOS/`FTH1` repression, and maps to a 2–3 step synthesis from verified PubChem building blocks with a 78% yield ORD precedent (`US07368446B2`).
+
+*(All findings remain in silico hypotheses awaiting experimental $A_{2A}$R binding and HLM/MPO reactive-metabolite trapping validation.)*
+
+---
+
 ## Next Steps for Collaboration / Experimental Validation
 
 This project is an open-source computational discovery portfolio built on a single workstation using open scientific databases (`ChEMBL`, `ClinicalTrials.gov`, `RCSB PDB`, `Open Reaction Database`) and open-source models/toolkits (`RDKit`, `OpenMM`, `Open Babel`, `CellGemma`). All results are *in silico* predictions awaiting experimental $A_{2A}$R binding and HLM/MPO reactive-metabolite trapping validation.
